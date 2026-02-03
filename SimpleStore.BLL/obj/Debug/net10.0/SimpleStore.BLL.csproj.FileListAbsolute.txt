@@ -1,0 +1,17 @@
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.BLL\bin\Debug\net10.0\SimpleStore.BLL.deps.json
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.BLL\bin\Debug\net10.0\SimpleStore.BLL.dll
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.BLL\bin\Debug\net10.0\SimpleStore.BLL.pdb
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.BLL\bin\Debug\net10.0\SimpleStore.DAL.dll
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.BLL\bin\Debug\net10.0\SimpleStore.DAL.pdb
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.BLL\obj\Debug\net10.0\SimpleStore.BLL.csproj.AssemblyReference.cache
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.BLL\obj\Debug\net10.0\SimpleStore.BLL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.BLL\obj\Debug\net10.0\SimpleStore.BLL.AssemblyInfoInputs.cache
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.BLL\obj\Debug\net10.0\SimpleStore.BLL.AssemblyInfo.cs
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.BLL\obj\Debug\net10.0\SimpleStore.BLL.csproj.CoreCompileInputs.cache
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.BLL\obj\Debug\net10.0\SimpleSt.5E94F8D3.Up2Date
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.BLL\obj\Debug\net10.0\SimpleStore.BLL.dll
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.BLL\obj\Debug\net10.0\refint\SimpleStore.BLL.dll
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.BLL\obj\Debug\net10.0\SimpleStore.BLL.pdb
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.BLL\obj\Debug\net10.0\ref\SimpleStore.BLL.dll
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.BLL\bin\Debug\net10.0\SimpleStore.BLL.runtimeconfig.json
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.BLL\obj\Debug\net10.0\SimpleStore.BLL.genruntimeconfig.cache

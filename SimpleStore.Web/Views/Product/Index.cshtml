@@ -1,0 +1,15 @@
+﻿@model IEnumerable<SimpleStore.DAL.Models.Product>
+@{
+    Layout = "_Layout";
+}
+
+<h2 class="mb-4">Product List</h2>
+
+<div class="row">
+    @foreach (var product in Model)
+    {
+        <div class="col-md-4 mb-3">
+            @Html.Partial("_ProductCard", product)
+        </div>
+    }
+</div>

@@ -1,0 +1,14 @@
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.DAL\bin\Debug\net10.0\SimpleStore.DAL.deps.json
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.DAL\bin\Debug\net10.0\SimpleStore.DAL.dll
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.DAL\bin\Debug\net10.0\SimpleStore.DAL.pdb
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.DAL\obj\Debug\net10.0\SimpleStore.DAL.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.DAL\obj\Debug\net10.0\SimpleStore.DAL.AssemblyInfoInputs.cache
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.DAL\obj\Debug\net10.0\SimpleStore.DAL.AssemblyInfo.cs
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.DAL\obj\Debug\net10.0\SimpleStore.DAL.csproj.CoreCompileInputs.cache
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.DAL\obj\Debug\net10.0\SimpleStore.DAL.dll
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.DAL\obj\Debug\net10.0\refint\SimpleStore.DAL.dll
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.DAL\obj\Debug\net10.0\SimpleStore.DAL.pdb
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.DAL\obj\Debug\net10.0\ref\SimpleStore.DAL.dll
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.DAL\bin\Debug\net10.0\SimpleStore.DAL.runtimeconfig.json
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.DAL\obj\Debug\net10.0\SimpleStore.DAL.csproj.AssemblyReference.cache
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.DAL\obj\Debug\net10.0\SimpleStore.DAL.genruntimeconfig.cache

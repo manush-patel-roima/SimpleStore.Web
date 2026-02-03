@@ -1,0 +1,22 @@
+﻿@model SimpleStore.DAL.Models.Product
+@{
+    Layout = "_Layout";
+}
+
+<h2>Delete Product</h2>
+
+<div class="alert alert-warning">
+    Are you sure you want to delete this product?
+</div>
+
+<div class="mb-3">
+    <strong>@Model.Name</strong> <br />
+    Price: ₹@Model.Price <br />
+    Category: @Model.Category
+</div>
+
+<form asp-action="Delete" method="post">
+    <input type="hidden" asp-for="Id" />
+    <button type="submit" class="btn btn-danger">Yes, Delete</button>
+    <a asp-action="Index" class="btn btn-secondary">Cancel</a>
+</form>
