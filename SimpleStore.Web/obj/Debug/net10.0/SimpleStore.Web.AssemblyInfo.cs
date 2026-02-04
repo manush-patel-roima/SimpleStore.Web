@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("SimpleStore.Web")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1b076447642b52a1cc5d4e3ff0d23b813871194b")]
 [assembly: System.Reflection.AssemblyProductAttribute("SimpleStore.Web")]
 [assembly: System.Reflection.AssemblyTitleAttribute("SimpleStore.Web")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

@@ -223,3 +223,4 @@ C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.Web\bin\Debug\net10.0
 C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.Web\bin\Debug\net10.0\runtimes\win-arm64\native\Microsoft.Data.SqlClient.SNI.dll
 C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.Web\bin\Debug\net10.0\runtimes\win-x64\native\Microsoft.Data.SqlClient.SNI.dll
 C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.Web\bin\Debug\net10.0\runtimes\win-x86\native\Microsoft.Data.SqlClient.SNI.dll
+C:\Users\patelman\source\repos\SimpleStore.Web\SimpleStore.Web\obj\Debug\net10.0\SimpleStore.Web.sourcelink.json
